@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atividade Técnica — Lei de Ohm e Riscos Elétricos</title>
+<style>
+:root{--bg:#0b1020;--panel:#141d33;--panel2:#1b2944;--pink:#ff4f87;--cyan:#51d6e8;--text:#edf3ff;--muted:#aab8d0;--line:#2d3d5d}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top right,#202d4a 0,#0b1020 48%);color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif}
+header{padding:38px 20px 28px;text-align:center;background:linear-gradient(135deg,#151d35,#25172f);border-bottom:3px solid var(--pink)}
+header .tag{display:inline-block;color:#111827;background:var(--cyan);font-weight:800;padding:5px 12px;border-radius:20px;font-size:.78rem;letter-spacing:.08em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.15;margin:15px 0 8px}
+header p{color:var(--muted);margin:0}
+main{max-width:1050px;margin:26px auto;padding:0 16px 60px}
+.panel{background:rgba(20,29,51,.96);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 12px 35px #0003}
+h2{margin:0 0 12px;color:var(--cyan);font-size:1.35rem}
+h3{color:#fff;margin:0 0 8px;font-size:1rem}
+.instructions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.info{background:var(--panel2);border-radius:10px;padding:13px;color:var(--muted)}
+.info strong{display:block;color:var(--text);margin-bottom:4px}
+.formline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{display:block;color:var(--muted);font-size:.9rem;margin-bottom:5px}
+input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:#0d1629;color:white;font-size:1rem}
+.formula{padding:13px 16px;border-left:4px solid var(--pink);background:#101a30;border-radius:8px;margin:12px 0;color:#fff}
+.question{padding:16px;margin:12px 0;background:#101a30;border:1px solid var(--line);border-radius:11px}
+.qnum{color:var(--pink);font-weight:800;margin-right:7px}
+.qtext{margin:0}
+.hint{color:var(--muted);font-size:.9rem}
+footer{text-align:center;color:var(--muted);padding:20px;border-top:1px solid var(--line)}
+.notice{border:1px solid #8d5b2b;background:#352616;color:#ffe0b5;padding:13px 15px;border-radius:10px}
+@media print{body{background:#fff;color:#111}header{background:#fff;color:#111;border-color:#111}header p,.hint,.info,label,footer{color:#333}.panel,.question,.info,.formula{background:#fff;color:#111;box-shadow:none;border-color:#bbb}h2,h3,.qnum{color:#111}input{border:1px solid #777;color:#111}}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">ATIVIDADE TÉCNICA • INSTALAÇÕES ELÉTRICAS</span>
+  <h1>Lei de Ohm e Riscos Elétricos</h1>
+  <p>Raciocínio técnico, análise de situações e prevenção de acidentes</p>
+</header>
+<main>
+<section class="panel">
+  <h2>Identificação do estudante</h2>
+  <div class="formline">
+    <div><label for="nome">Nome completo</label><input id="nome" autocomplete="off" placeholder="Digite seu nome"></div>
+    <div><label for="matricula">Matrícula / Registro</label><input id="matricula" autocomplete="off" placeholder="Digite sua matrícula"></div>
+    <div><label for="turma">Turma</label><input id="turma" autocomplete="off" placeholder="Informe sua turma"></div>
+  </div>
+</section>
+<section class="panel">
+  <h2>Orientações gerais</h2>
+  <div class="instructions">
+    <div class="info"><strong>Parte 1 — Lei de Ohm</strong>Resolva as 20 situações apresentando fórmula, substituição dos valores, cálculo e unidade de medida.</div>
+    <div class="info"><strong>Parte 2 — Riscos elétricos</strong>Responda às 15 questões com justificativas técnicas e exemplos quando solicitado.</div>
+    <div class="info"><strong>Entrega</strong>Registre as respostas no caderno ou no formato indicado pelo professor. Identifique todas as questões.</div>
+    <div class="info"><strong>Critério técnico</strong>Considere as unidades corretas: volt (V), ampère (A), ohm (Ω) e watt (W).</div>
+  </div>
+  <div class="notice" style="margin-top:15px"><strong>Segurança:</strong> esta atividade é teórica. Não realize medições, testes ou intervenções em circuitos energizados. Atividades práticas elétricas exigem procedimentos, autorização e supervisão adequados.</div>
+</section>
+<section class="panel">
+  <h2>Referência para os cálculos</h2>
+  <div class="formula"><strong>Lei de Ohm:</strong> V = R × I &nbsp; | &nbsp; I = V ÷ R &nbsp; | &nbsp; R = V ÷ I</div>
+  <div class="formula"><strong>Potência elétrica:</strong> P = V × I</div>
+  <p class="hint">V = tensão elétrica; I = corrente elétrica; R = resistência elétrica; P = potência elétrica. Quando necessário, converta mA para A e kΩ para Ω antes de calcular.</p>
+</section>
+
+<section class="panel">
+  <h2>Parte 1 — 20 questões de Lei de Ohm</h2>
+  <p class="hint">Apresente o desenvolvimento completo. Não informe apenas o resultado final.</p>
+  <div class="question"><p class="qtext"><span class="qnum">01.</span>Um resistor de 20 Ω é percorrido por uma corrente de 2 A. Calcule a tensão elétrica aplicada ao componente.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">02.</span>Um equipamento está ligado a uma fonte de 120 V e apresenta resistência equivalente de 30 Ω. Determine a corrente elétrica do circuito.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">03.</span>Em um circuito, a tensão é de 220 V e a corrente medida em condição de funcionamento normal é de 5 A. Calcule a resistência equivalente.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">04.</span>Uma carga resistiva de 44 Ω é alimentada por 220 V. Determine a corrente elétrica que circula pela carga.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">05.</span>Um circuito apresenta resistência de 15 Ω e corrente de 0,8 A. Calcule a tensão necessária para essa condição.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">06.</span>Um componente está submetido a 12 V e é percorrido por 0,5 A. Determine sua resistência elétrica.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">07.</span>Um aparelho de 1.100 W opera em uma rede de 220 V. Considerando a relação P = V × I, calcule a corrente nominal aproximada.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">08.</span>Uma carga consome 660 W quando ligada a 110 V. Determine a corrente elétrica solicitada pela carga.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">09.</span>Um resistor de 100 Ω está conectado a uma fonte de 24 V. Calcule a corrente em ampères e em miliampères.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">10.</span>Um circuito apresenta corrente de 250 mA e resistência de 40 Ω. Converta a corrente para ampères e determine a tensão.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">11.</span>Uma resistência de 2,2 kΩ é submetida a 11 V. Converta a resistência para ohms e calcule a corrente em mA.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">12.</span>Um equipamento possui resistência equivalente de 55 Ω e está conectado a 127 V. Determine a corrente elétrica aproximada, com duas casas decimais.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">13.</span>Uma carga opera com tensão de 24 V e corrente de 3 A. Calcule a potência elétrica consumida.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">14.</span>Um equipamento de 2.000 W é alimentado por 200 V. Determine a corrente elétrica de funcionamento, considerando fator de potência igual a 1.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">15.</span>Um resistor dissipa 48 W quando submetido a 12 V. Calcule a corrente e, em seguida, a resistência do componente.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">16.</span>Em uma bancada didática, um circuito resistivo apresenta 9 V e 0,3 A. Determine a resistência e a potência elétrica.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">17.</span>Uma carga de 880 W é ligada a 220 V. Calcule a corrente. Depois, explique por que a corrente calculada é importante para a análise do circuito.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">18.</span>Um circuito apresenta resistência de 18 Ω. Se a tensão aplicada passar de 36 V para 54 V, calcule a corrente nas duas situações e compare os resultados.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">19.</span>Um componente é percorrido por 1,5 A sob tensão de 30 V. Determine sua resistência. Se a tensão for reduzida para 15 V e a resistência permanecer constante, qual será a nova corrente?</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">20.</span>Uma instalação didática alimenta simultaneamente duas cargas resistivas: carga A de 600 W e carga B de 400 W, ambas em 200 V. Calcule a corrente de cada carga e a corrente total, considerando alimentação em paralelo e fator de potência igual a 1.</p></div>
+</section>
+
+<section class="panel">
+  <h2>Parte 2 — 15 questões sobre riscos elétricos</h2>
+  <p class="hint">Responda de forma dissertativa, utilizando conceitos de segurança do trabalho e prevenção de acidentes.</p>
+  <div class="question"><p class="qtext"><span class="qnum">21.</span>Explique a diferença entre choque elétrico, arco elétrico e queimadura elétrica. Apresente um exemplo de situação que possa originar cada ocorrência.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">22.</span>Um trabalhador percebe que a isolação de um cabo está danificada. Qual deve ser sua conduta imediata? Justifique por que não se deve continuar utilizando o equipamento.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">23.</span>Explique como a corrente elétrica pode atravessar o corpo humano e cite fatores que influenciam a gravidade de um choque elétrico.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">24.</span>Qual é a função do dispositivo DR em uma instalação elétrica? Explique que tipo de situação ele ajuda a detectar e por que não substitui todas as demais medidas de proteção.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">25.</span>Explique a finalidade do aterramento de proteção e a importância da continuidade do condutor de proteção (PE).</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">26.</span>O que significa desenergizar uma instalação para a execução de um serviço? Descreva, em termos gerais, por que desligar apenas um interruptor pode não ser suficiente.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">27.</span>Explique a importância do bloqueio e da identificação (etiquetagem) de dispositivos de seccionamento durante uma manutenção elétrica.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">28.</span>Cite cinco exemplos de Equipamentos de Proteção Individual (EPIs) que podem ser requeridos em atividades elétricas, conforme análise de risco, e explique por que a seleção deve ser específica para a tarefa.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">29.</span>Qual é a diferença entre EPI e EPC? Apresente dois exemplos de cada um aplicáveis à prevenção de riscos elétricos.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">30.</span>Um funcionário utiliza uma escada metálica próximo a uma instalação elétrica. Identifique os riscos envolvidos e proponha medidas preventivas adequadas.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">31.</span>Explique por que ambientes úmidos, pisos molhados e mãos molhadas podem aumentar o risco de choque elétrico.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">32.</span>O que é análise de risco antes de uma atividade elétrica? Indique pelo menos quatro aspectos que devem ser avaliados antes do início do serviço.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">33.</span>Em caso de acidente com uma pessoa em contato com uma fonte elétrica, quais cuidados devem ser tomados antes de prestar socorro? Explique por que não se deve tocar diretamente na vítima enquanto a fonte não estiver controlada.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">34.</span>Explique a importância da NR-10 para trabalhadores que interagem direta ou indiretamente com instalações e serviços em eletricidade. Cite medidas de prevenção previstas no contexto da norma.</p></div>
+  <div class="question"><p class="qtext"><span class="qnum">35.</span>Estudo de caso: em uma oficina, um colaborador pretende substituir uma tomada com sinais de aquecimento sem comunicar o responsável, sem bloquear o circuito e sem confirmar a ausência de tensão. Identifique no mínimo cinco falhas de segurança e descreva uma sequência segura de providências, considerando que o serviço deve ser executado por profissional autorizado e qualificado conforme os requisitos aplicáveis.</p></div>
+</section>
+<section class="panel">
+  <h2>Orientação para finalização</h2>
+  <p>Revise os cálculos, confira as unidades de medida e certifique-se de que as respostas dissertativas apresentam justificativas técnicas. A segurança deve ser tratada como prioridade em qualquer atividade envolvendo eletricidade.</p>
+  <p class="hint">Material didático para fins educacionais. A execução de serviços elétricos deve seguir a legislação, as normas técnicas aplicáveis, os procedimentos da organização e a avaliação de risco da atividade.</p>
+</section>
+</main>
+<footer>ATIVIDADE TÉCNICA • LEI DE OHM E SEGURANÇA EM ELETRICIDADE</footer>
+<script>
+/* Barreiras básicas contra cópia casual. Não impedem capturas de tela,
+   fotografia, ferramentas do navegador ou acesso ao código-fonte. */
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('cut', e => e.preventDefault());
+document.addEventListener('paste', e => e.preventDefault());
+document.addEventListener('selectstart', e => {
+  if (!['INPUT'].includes(e.target.tagName)) e.preventDefault();
+});
+document.addEventListener('keydown', e => {
+  const k=e.key.toLowerCase();
+  if ((e.ctrlKey||e.metaKey) && ['c','x','v','a','s','u','p'].includes(k)) e.preventDefault();
+  if (e.key==='F12' || (e.ctrlKey&&e.shiftKey&&['i','j','c'].includes(k))) e.preventDefault();
+});
+</script>
+</body>
+</html>
